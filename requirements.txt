@@ -1,0 +1,16 @@
+Django>=4.2
+channels>=4.0
+channels-redis>=4.0
+asgiref>=3.7
+djangorestframework>=3.14
+pymongo>=4.4
+python-dotenv>=1.0.0
+reportlab>=4.0.0
+Pillow>=9.0
+redis>=4.6
+uvicorn>=0.22    # ASGI server for production/testing (optional)
+daphne>=4.0      # alternative ASGI server (optional)
+
+# Optional / uncomment if you plan to use Celery for background tasks:
+# celery>=5.3
+# kombu>=5.2
